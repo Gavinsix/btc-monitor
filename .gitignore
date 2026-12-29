@@ -1,0 +1,9 @@
+# 密钥和本地配置，不要提交
+config.json
+*.log
+status.json
+last_startup_notify.json
+__pycache__/
+venv/
+*.apk
+*.zip
