@@ -1,0 +1,19 @@
+[Unit]
+Description=OKX BTC perpetual anomaly monitor to Telegram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/tg-okx-bot
+EnvironmentFile=/etc/environment
+ExecStart=/home/hatch/workspace/tg-okx-bot/venv/bin/python -u /home/hatch/workspace/tg-okx-bot/vm_bot2.py
+Restart=always
+RestartSec=10
+TimeoutStopSec=15
+KillMode=control-group
+StandardOutput=append:/home/hatch/workspace/tg-okx-bot/bot.log
+StandardError=append:/home/hatch/workspace/tg-okx-bot/bot.log
+
+[Install]
+WantedBy=default.target

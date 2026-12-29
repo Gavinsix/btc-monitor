@@ -1,0 +1,25 @@
+{
+  "telegram_bot_token": "在此填入你的机器人令牌",
+  "telegram_chat_id": "你的Telegram聊天ID",
+  "inst_id": "BTC-USDT-SWAP",
+  "price_move_1m_pct": 0.4,
+  "price_move_5m_pct": 1.0,
+  "oi_change_5m_pct": 1.0,
+  "oi_change_15m_pct": 2.0,
+  "funding_warn_pct": 0.05,
+  "funding_extreme_pct": 0.1,
+  "liquidation_single_usd": 500000,
+  "liquidation_5m_total_usd": 5000000,
+  "key_levels": [
+    45000,
+    48000,
+    50000
+  ],
+  "cooldown_sec": {
+    "price": 300,
+    "oi": 600,
+    "funding": 3600,
+    "liquidation": 300,
+    "level": 1800
+  }
+}

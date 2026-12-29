@@ -1,0 +1,41 @@
+{
+  "telegram_chat_id": "你的Telegram聊天ID",
+  "inst_id": "BTC-USDT-SWAP",
+  "price_move_1m_pct": 0.25,
+  "price_move_5m_pct": 0.6,
+  "price_move_15m_pct": 1.0,
+  "oi_change_5m_pct": 0.6,
+  "oi_change_15m_pct": 1.2,
+  "funding_warn_pct": 0.03,
+  "funding_extreme_pct": 0.07,
+  "liquidation_single_usd": 200000,
+  "liquidation_5m_total_usd": 2000000,
+  "key_levels": [
+    45000,
+    48000,
+    50000
+  ],
+  "big_trade_usd": 300000,
+  "cvd_5m_btc": 40,
+  "cvd_15m_btc": 80,
+  "buy_ratio_high": 65,
+  "buy_ratio_low": 35,
+  "buy_ratio_min_vol_btc": 30,
+  "book_ratio_high": 2.5,
+  "book_ratio_low": 0.4,
+  "premium_pct": 0.05,
+  "volume_spike_mult": 2.5,
+  "cooldown_sec": {
+    "price": 300,
+    "oi": 600,
+    "funding": 3600,
+    "liquidation": 300,
+    "level": 1800,
+    "big_trade": 180,
+    "cvd": 600,
+    "book": 600,
+    "premium": 1800,
+    "indicator": 1800,
+    "squeeze": 7200
+  }
+}
